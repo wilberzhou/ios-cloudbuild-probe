@@ -1,0 +1,5 @@
+# 统一换行：云端 macOS 与 Windows 混用时避免 CRLF 污染 Swift/YAML
+* text=auto eol=lf
+*.png binary
+*.ipa binary
+*.xcarchive binary
